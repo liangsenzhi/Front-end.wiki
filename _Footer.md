@@ -881,6 +881,6 @@ setTimeout 的第一个参数使用字符串而非函数的话，会引发内存
 格式不断修改更新中。
 </code></pre>
 
-<h3><a id="user-content-更新时间--2015724" class="anchor" href="#更新时间--2015724" aria-hidden="true"><span class="octicon octicon-link"></span></a>更新时间:  2015/7/24</h3>
+<h3><a id="user-content-更新时间--2015724" class="anchor" href="#更新时间--2015724" aria-hidden="true"><span class="octicon octicon-link"></span></a>更新时间:  2015/7/28</h3>
 
 </article>
