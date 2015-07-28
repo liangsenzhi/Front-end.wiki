@@ -1,1 +1,1 @@
-Welcome to the Front-end wiki!
+Welcome to Liang Senzhi's front end knowledge collection center!
