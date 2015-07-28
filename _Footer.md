@@ -1,4 +1,4 @@
-    <article class="markdown-body entry-content" itemprop="mainContentOfPage"><h1><a id="user-content-前端开发面试题" class="anchor" href="#前端开发面试题" aria-hidden="true"><span class="octicon octicon-link"></span></a>前端开发面试题</h1>
+# 前端开发面试题
 
 <h2><a id="user-content-前言" class="anchor" href="#前言" aria-hidden="true"><span class="octicon octicon-link"></span></a><a name="user-content-preface">前言</a></h2>
 
