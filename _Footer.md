@@ -883,6 +883,4 @@ setTimeout 的第一个参数使用字符串而非函数的话，会引发内存
 
 <h3><a id="user-content-更新时间--2015724" class="anchor" href="#更新时间--2015724" aria-hidden="true"><span class="octicon octicon-link"></span></a>更新时间:  2015/7/24</h3>
 
-<pre><code>爱机车、爱骑行、爱旅行、爱摄影、爱阅读的前端开发攻城师。 我的微博：http://weibo.com/920802999
-</code></pre>
 </article>
